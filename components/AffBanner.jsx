@@ -2,7 +2,7 @@ const chips = [
   { label: "Flipkart", emoji: "🛍", href: "https://fktr.in/hS4ok0w" },
   { label: "AJIO", emoji: "👗", href: "https://ajiio.in/zj9NmX1" },
   { label: "Myntra", emoji: "👠", href: "https://myntr.it/gmVEjLz" },
-  { label: "Foxtale", emoji: "🧴", href: "https://bitli.in/0WcoIdg" },
+  { label: "Nykaa Beauty", emoji: "💄", href: "https://extp.in/jXJnlt" },
   { label: "Shopsy", emoji: "🏷", href: "https://bitli.in/smQOcU2" },
   { label: "Reliance Digital", emoji: "📺", href: "https://bitli.in/1Yd4xKK" },
 ];
