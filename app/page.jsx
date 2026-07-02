@@ -1,12 +1,15 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import HeroCounter from "@/components/HeroCounter";
+import AffBanner from "@/components/AffBanner";
 import { tools, categories } from "@/lib/tools";
 import ToolGrid from "@/components/ToolGrid";
 
 export default function Home() {
   return (
     <>
+      <AffBanner />
+
       {/* ---------- HERO ---------- */}
       <section className="mx-auto max-w-6xl px-5 pt-16 pb-20 sm:pt-24 sm:pb-28">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
