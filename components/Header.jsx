@@ -17,23 +17,20 @@ const socials = [
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 bg-paper/85 backdrop-blur-md border-b border-line">
+    <header className="sticky top-0 z-50 bg-paper border-b-[3px] border-ink">
       <div className="mx-auto max-w-6xl px-5 py-4 flex flex-col gap-3">
         <div className="flex items-center justify-between">
-          <Link href="/" className="flex items-baseline gap-1 select-none">
-            <span className="h-display text-[1.35rem] text-ink">Ki</span>
-            <span className="h-display text-[1.35rem] text-emerald">Tools</span>
-            <span className="ml-2 hidden sm:inline text-[0.6rem] font-bold tracking-[0.28em] uppercase text-muted">
-              100 tools · Free · No signup
+          <Link href="/" className="flex items-center gap-2 select-none">
+            <span className="h-display text-[1.6rem] text-ink">Ki</span>
+            <span className="h-display text-[1.6rem] text-amber-deep">Tools</span>
+            <span className="ml-1 hidden sm:inline-block chip-outline px-2 py-0.5 text-[0.6rem] tracking-[0.14em] uppercase">
+              100 tools
             </span>
           </Link>
-          <nav className="flex items-center gap-6 text-[0.8rem] font-semibold tracking-wide">
-            <Link href="/deals" className="link-line text-ink/80 hover:text-ink">Deals</Link>
-            <Link href="/guides" className="link-line hidden sm:inline text-ink/80 hover:text-ink">Guides</Link>
-            <Link
-              href="/#tools"
-              className="rounded-full bg-emerald px-4 py-2 text-white text-[0.72rem] font-bold tracking-[0.14em] uppercase transition-colors hover:bg-emerald-deep"
-            >
+          <nav className="flex items-center gap-5 text-[0.8rem] font-bold uppercase tracking-wide">
+            <Link href="/deals" className="link-line text-ink hover:text-amber-deep">Deals</Link>
+            <Link href="/guides" className="link-line hidden sm:inline text-ink hover:text-amber-deep">Guides</Link>
+            <Link href="/#tools" className="btn-amber px-4 py-2 text-[0.72rem]">
               Start using
             </Link>
           </nav>
@@ -45,7 +42,7 @@ export default function Header() {
               href={s.href}
               target="_blank"
               rel="noopener"
-              className="rounded-full border border-emerald/25 bg-emerald/5 px-3.5 py-1.5 text-[0.72rem] font-bold text-emerald transition-colors hover:bg-emerald hover:text-white"
+              className="chip-outline px-3 py-1.5 text-[0.72rem] transition-colors hover:bg-amber"
             >
               {s.emoji} {s.label}
             </a>

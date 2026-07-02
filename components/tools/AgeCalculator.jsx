@@ -51,8 +51,8 @@ export default function AgeCalculator() {
       </div>
 
       {age ? (
-        <div className="mt-7 rounded-xl bg-ink text-paper p-6 sm:p-7">
-          <p className="text-[0.65rem] uppercase tracking-[0.2em] font-bold text-marigold">Exact age</p>
+        <div className="mt-7 border-[3px] border-ink bg-ink text-paper p-6 sm:p-7">
+          <p className="text-[0.65rem] uppercase tracking-[0.2em] font-bold text-amber">Exact age</p>
           <p className="h-display text-3xl sm:text-4xl mt-2">
             <span className="result-num">{age.y}</span> years,{" "}
             <span className="result-num">{age.m}</span> months,{" "}

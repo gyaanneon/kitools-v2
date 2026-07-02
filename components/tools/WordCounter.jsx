@@ -32,8 +32,8 @@ export default function WordCounter() {
       />
       <div className="mt-5 grid grid-cols-2 sm:grid-cols-5 gap-3">
         {stats.map((s) => (
-          <div key={s.label} className="rounded-lg bg-paper px-3 py-3 text-center">
-            <p className="result-num text-xl font-medium text-emerald">{s.value}</p>
+          <div key={s.label} className="border-2 border-ink px-3 py-3 text-center">
+            <p className="result-num text-xl font-medium text-ink">{s.value}</p>
             <p className="text-[0.6rem] uppercase tracking-widest text-muted mt-1">{s.label}</p>
           </div>
         ))}

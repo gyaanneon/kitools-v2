@@ -55,12 +55,12 @@ export default function EmiCalculator() {
         </label>
       </div>
 
-      <div className="mt-7 rounded-xl bg-ink text-paper p-6 sm:p-7">
-        <p className="text-[0.65rem] uppercase tracking-[0.2em] font-bold text-marigold">Monthly EMI</p>
+      <div className="mt-7 border-[3px] border-ink bg-ink text-paper p-6 sm:p-7">
+        <p className="text-[0.65rem] uppercase tracking-[0.2em] font-bold text-amber">Monthly EMI</p>
         <p className="result-num text-4xl sm:text-5xl mt-2">{fmt(emi)}</p>
         <div className="mt-6 h-2 rounded-full bg-white/15 overflow-hidden" aria-hidden="true">
           <div
-            className="h-full bg-marigold transition-all duration-500"
+            className="h-full bg-amber transition-all duration-500"
             style={{ width: `${interestShare}%` }}
           />
         </div>
@@ -71,7 +71,7 @@ export default function EmiCalculator() {
           </div>
           <div className="text-right">
             <p className="text-paper/50 text-[0.65rem] uppercase tracking-widest">
-              Total interest <span className="text-marigold">({interestShare.toFixed(0)}%)</span>
+              Total interest <span className="text-amber">({interestShare.toFixed(0)}%)</span>
             </p>
             <p className="result-num mt-1">{fmt(interest)}</p>
           </div>

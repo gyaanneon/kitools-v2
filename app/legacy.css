@@ -204,3 +204,71 @@
 }
 .legacy .noscript-msg{background:#1a0a0a;border:1px solid var(--red);color:var(--red);padding:10px;text-align:center;font-size:.8rem;}
 
+
+/* ================= BOLD UTILITY OVERRIDE ================= */
+/* Forces the ported legacy markup (tool cards, deal chips, guide cards)
+   to match the new site design instead of the old rounded/shadow look. */
+
+.legacy .tool-card,
+.legacy .guide-card {
+  border-radius: 0 !important;
+  border: 3px solid #111 !important;
+  box-shadow: none !important;
+  background: #fff !important;
+}
+.legacy .tool-card:hover,
+.legacy .guide-card:hover {
+  transform: translate(-2px, -2px) !important;
+  box-shadow: 6px 6px 0 #111 !important;
+}
+.legacy .card-header {
+  background: #FAF9F6 !important;
+}
+.legacy .card-title,
+.legacy h3, .legacy h4 {
+  font-family: "Anton", Impact, "Arial Black", sans-serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: -0.01em !important;
+}
+.legacy button,
+.legacy .btn,
+.legacy input[type="button"] {
+  border-radius: 0 !important;
+  border: 2.5px solid #111 !important;
+  background: #FFD23F !important;
+  color: #111 !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  box-shadow: none !important;
+}
+.legacy button:hover,
+.legacy .btn:hover {
+  background: #FF8A00 !important;
+  color: #fff !important;
+}
+.legacy input, .legacy select, .legacy textarea {
+  border-radius: 0 !important;
+  border: 2.5px solid #111 !important;
+}
+.legacy .deal-chip,
+.legacy .aff-chip {
+  border-radius: 0 !important;
+  border: 2px solid #111 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  font-weight: 700 !important;
+}
+.legacy .deal-chip:hover,
+.legacy .aff-chip:hover {
+  background: #111 !important;
+  color: #fff !important;
+}
+.legacy .deal-category,
+.legacy .section-header,
+.legacy .deals-intro {
+  border-radius: 0 !important;
+}
+.legacy a {
+  color: #FF8A00 !important;
+}

@@ -9,9 +9,9 @@ const chips = [
 
 export default function AffBanner() {
   return (
-    <div className="bg-gradient-to-r from-marigold to-[#DE6A16] px-5 py-6 text-center">
-      <p className="text-[0.8rem] sm:text-sm font-extrabold tracking-wide text-[#3a2a00]">
-        🛒 SHOP &amp; SAVE · EARN CASHBACK ON EVERY ORDER
+    <div className="bg-amber border-b-[3px] border-ink px-5 py-6 text-center">
+      <p className="text-[0.85rem] sm:text-sm font-extrabold uppercase tracking-wide text-ink">
+        Shop & save · earn cashback on every order
       </p>
       <div className="mt-3 flex flex-wrap justify-center gap-2">
         {chips.map((c) => (
@@ -20,13 +20,13 @@ export default function AffBanner() {
             href={c.href}
             target="_blank"
             rel="nofollow noopener"
-            className="rounded-full bg-white/90 px-4 py-2 text-[0.82rem] font-bold text-[#3a2a00] shadow-sm transition-colors hover:bg-ink hover:text-white"
+            className="border-2 border-ink bg-white px-4 py-2 text-[0.82rem] font-bold text-ink transition-colors hover:bg-ink hover:text-white"
           >
             {c.emoji} {c.label}
           </a>
         ))}
       </div>
-      <p className="mt-3 text-[0.72rem] text-[#3a2a00]/70">
+      <p className="mt-3 text-[0.72rem] text-ink/70">
         We may earn a commission when you shop through links on this page, at no extra cost to you.
       </p>
     </div>
